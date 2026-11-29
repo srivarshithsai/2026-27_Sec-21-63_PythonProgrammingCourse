@@ -1,12 +1,16 @@
-number = int(input("Enter a number between 1 and 100: "))
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+z = int(input("Enter third number: "))
 
-count = 0
-
-for i in range(1, number + 1):
-    if number % i == 0:
-        count = count + 1
-
-if count == 2:
-    print(f"{number} is a prime number (divisor count = {count})")
+if x <= y:
+    if x <= z:
+        smallest = x
+    else:
+        smallest = z
 else:
-    print(f"{number} is not a prime number (divisor count = {count})")
+    if y <= z:
+        smallest = y
+    else:
+        smallest = z
+
+print(f"Smallest = {smallest} (among {x}, {y}, {z})")
